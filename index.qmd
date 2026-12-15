@@ -1,0 +1,28 @@
+# Pendahuluan {.unnumbered}
+
+Buku rangkuman ini disusun sebagai panduan belajar ringkas (*konsep intisari*) untuk topik-topik utama dalam mata kuliah **Fisika Zat Padat**, yaitu:
+
+1. **Bab 1 — Elektron dalam Zat Padat** (berdasarkan `1_Elektron_dalam_Zat_Padat.pdf`)
+2. **Bab 2 — Semikonduktor** (berdasarkan `2_Semikonduktor.pdf`)
+3. **Bab 3 — Material Dielektrik** (berdasarkan `3_Material_Dielektrik.pdf`)
+4. **Bab 4 — Ferroelektrik dan Piezoelektrik** (berdasarkan `4_Ferroelektrik_Piezoelektrik.pdf`)
+5. **Bab 5 — Sifat Magnetik Zat Padat** (berdasarkan `5_SifatMagnetik.pdf`)
+6. **Bab 6 — Superkonduktor** (berdasarkan `6_Superkonduktor.pdf`)
+
+## Peta Konsep & Tujuan Pembelajaran
+
+Memahami perilaku elektron dan muatan terikat di dalam kisi kristal merupakan fondasi untuk menjelaskan perbedaan sifat listrik, magnetik, dan kuantum berbagai material—mulai dari konduktor, semikonduktor, isolator/dielektrik, material fungsional ferroelektrik dan piezoelektrik, material magnetik, hingga superkonduktor.
+
+| Bab | Fokus Konsep Intisari | Pertanyaan Kunci yang Dijawab |
+|---|---|---|
+| **Bab 1: Elektron dalam Zat Padat** | Teori pita energi, Teorema Bloch, Model Kronig–Penney, relasi dispersi $E(k)$, distribusi Fermi–Dirac, transisi *interband* & *intraband* | Mengapa dalam kristal terbentuk pita energi dan celah pita (*band gap*)? Bagaimana pita energi membedakan konduktor, semikonduktor, dan isolator? |
+| **Bab 2: Semikonduktor** | Ikatan kovalen & pembangkitan elektron–*hole*, massa efektif $m^*$, mobilitas $\mu$, arus *drift* & difusi, semikonduktor intrinsik vs ekstrinsik, sambungan $p\text{-}n$ | Bagaimana pembawa muatan bergerak dalam semikonduktor? Bagaimana *doping* dan sambungan $p\text{-}n$ mengendalikan arus listrik? |
+| **Bab 3: Material Dielektrik** | Kapasitor & konstanta dielektrik $\varepsilon_r$, polarisasi $P$, polarisabilitas $\alpha$, medan lokal (Rongga Lorentz), Clausius–Mossotti, sumber polarisabilitas & ketergantungan frekuensi | Bagaimana material dielektrik merespons medan listrik melalui polarisasi? Apa perbedaan mekanisme elektronik, ionik, dan dipolar? |
+| **Bab 4: Ferroelektrik dan Piezoelektrik** | Polarisasi spontan $P_s$, mekanisme *displacive* vs *order–disorder*, titik Curie $T_C$ ($\text{BaTiO}_3$), domain & kurva histeresis $P\text{-}E$, FeRAM, *direct* & *converse piezoelectric effect* | Mengapa material ferroelektrik dapat mempertahankan polarisasi tanpa medan luar? Bagaimana efek piezoelektrik mengubah energi mekanik menjadi listrik dan sebaliknya? |
+| **Bab 5: Sifat Magnetik Zat Padat** | Momen dipol orbital & spin ($\mu_B$), Aturan Hund, diamagnetisme & paramagnetisme (Langevin, Hukum Curie), interaksi pertukaran ($J$), hukum Curie–Weiss, ferrimagnetik, domain & histeresis $B\text{–}H$ | Dari mana asal kemagnetan atomik? Apa perbedaan diamagnetik, paramagnetik, feromagnetik, antiferomagnetik, dan ferrimagnetik? |
+| **Bab 6: Superkonduktor** | Resistansi nol ($T_c$), Efek Meissner ($\chi \approx -1$), Teori BCS & pasangan Cooper, celah energi $E_g = 2\Delta$, Persamaan London I & II, kedalaman penetrasi $\lambda_L$, medan kritis $B_c$ | Apa perbedaan konduktor sempurna dengan superkonduktor? Bagaimana teori BCS dan London menjelaskan resistansi nol dan Efek Meissner? |
+
+::: {.callout-tip}
+## Cara Menggunakan Rangkuman Ini
+Gunakan **sidebar di sebelah kiri** untuk berpindah antar bab, dan **daftar isi (*On this page*) di sebelah kanan** untuk melompat langsung ke sub-topik tertentu. Setiap bab dilengkapi dengan persamaan kunci, kotak intisari, serta diagram dan ilustrasi konseptual dari materi kuliah.
+:::

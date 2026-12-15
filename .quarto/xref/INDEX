@@ -1,0 +1,23 @@
+{
+  "index.qmd": {
+    "index.html": "f21de73a"
+  },
+  "01_elektron_zat_padat.qmd": {
+    "01_elektron_zat_padat.html": "a4c3d8e6"
+  },
+  "02_semikonduktor.qmd": {
+    "02_semikonduktor.html": "304467c0"
+  },
+  "03_material_dielektrik.qmd": {
+    "03_material_dielektrik.html": "091f6cff"
+  },
+  "04_ferroelektrik_piezoelektrik.qmd": {
+    "04_ferroelektrik_piezoelektrik.html": "c3ed8568"
+  },
+  "05_sifat_magnetik.qmd": {
+    "05_sifat_magnetik.html": "e257d489"
+  },
+  "06_superkonduktor.qmd": {
+    "06_superkonduktor.html": "551f0def"
+  }
+}

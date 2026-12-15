@@ -1,0 +1,186 @@
+# Semikonduktor
+
+Bab ini membahas sifat listrik semikonduktor, mekanisme gerak pembawa muatan (*elektron* dan *hole*), perbedaan semikonduktor **intrinsik** dan **ekstrinsik (*doping*)**, serta prinsip kerja **sambungan $p\text{-}n$**.
+
+---
+
+## Karakteristik dan Ikatan Atom dalam Semikonduktor
+
+### Konduksi Intraband vs Interband dan Pengaruh Temperatur
+
+Dalam semikonduktor, terdapat dua proses konduksi yang saling melengkapi:
+
+1. **Interband:** eksitasi elektron dari pita valensi ke pita konduksi (akibat energi termal atau foton) yang menghasilkan pasangan **elektron bebas** dan ***hole***.
+2. **Intraband:** setelah pembawa muatan terbentuk, elektron di pita konduksi dan *hole* di pita valensi bergerak di dalam pitanya masing-masing akibat medan listrik $E$, menghasilkan **arus *drift***.
+
+![Perbedaan mekanisme konduksi *intraband* (gerak dalam pita yang sama) dan *interband* (pembangkitan pasangan elektron–*hole* melintasi $E_g$).](images/bab2_intraband_interband.png){width=90%}
+
+Pengaruh temperatur terhadap konduktivitas listrik ($\sigma$) sangat berbeda antar kelas material:
+
+- **Konduktor:** jumlah pembawa muatan hampir tetap, tetapi hamburan kisi meningkat saat $T$ naik sehingga mobilitas dan konduktivitas **menurun**.
+- **Semikonduktor:** kenaikan $T$ membangkitkan lebih banyak pasangan elektron–*hole* secara eksponensial sehingga konduktivitas **meningkat tajam**.
+- **Isolator:** *band gap* sangat besar sehingga konduktivitas tetap **sangat rendah**.
+
+![Skema kualitatif pengaruh temperatur $T$ terhadap konduktivitas listrik $\sigma$ pada konduktor, semikonduktor, dan isolator.](images/bab2_pengaruh_temperatur.png){width=85%}
+
+### Bahan Semikonduktor dan Ikatan Kovalen Silikon (Si)
+
+Semikonduktor memiliki konduktivitas di antara isolator dan konduktor ($\sim 10^{-6} - 10^4\ \Omega^{-1}\text{m}^{-1}$) dengan celah energi $E_g < 6\text{ eV}$ (umumnya $0{,}1 - 3\text{ eV}$). Contoh bahan semikonduktor meliputi:
+
+- **Golongan IV:** $\text{Si, Ge, Sn}$
+- **Golongan III–V:** $\text{GaAs, GaP, InP}$
+- **Golongan II–VI:** $\text{CdS, ZnS, CdTe}$
+- **Golongan IV–VI:** $\text{PbS, PbTe}$
+
+Atom silikon memiliki konfigurasi kulit $2\text{-}8\text{-}4$ (4 elektron valensi) yang membentuk **ikatan kovalen** dengan 4 atom Si tetangganya. Pada suhu rendah, hampir semua elektron terikat dalam ikatan kovalen; saat suhu naik, energi termal memutus sebagian ikatan sehingga terbentuk **elektron bebas** dan kekosongan bermuatan positif efektif yang disebut ***hole***.
+
+![Struktur atom Si, ikatan kovalen antaratom Si, serta pembentukan elektron bebas dan *hole* akibat energi termal.](images/bab2_ikatan_kovalen_si.png){width=90%}
+
+![Pembangkitan pasangan elektron–*hole* oleh energi panas dan timbulnya arus listrik saat diberi tegangan eksternal $V$.](images/bab2_konduksi_intrinsik.png){width=90%}
+
+---
+
+## Gejala Transport dan Massa Efektif
+
+### Massa Efektif Elektron ($m_e^*$) dan *Hole* ($m_h^*$)
+
+Karena elektron di dalam kristal bergerak dalam potensial periodik kisi, responsnya terhadap gaya luar $F$ dinyatakan menggunakan **massa efektif ($m^*$)** yang diturunkan dari persamaan semiklasik $v = \frac{1}{\hbar}\frac{dE}{dk}$ dan $\hbar\frac{dk}{dt} = F$:
+
+$$a = \frac{dv}{dt} = \frac{1}{\hbar^2}\frac{d^2 E}{dk^2}\,F \implies \frac{1}{m^*} = \frac{1}{\hbar^2}\frac{d^2 E}{dk^2}$$
+
+- **Massa efektif elektron** (di sekitar minimum pita konduksi, kelengkungan positif $\frac{d^2 E_c}{dk^2} > 0$):
+  $$m_e^* = \frac{\hbar^2}{d^2 E_c / dk^2} > 0$$
+- **Massa efektif *hole*** (di sekitar maksimum pita valensi, kelengkungan negatif $\frac{d^2 E_v}{dk^2} < 0$):
+  $$m_h^* = -\frac{\hbar^2}{d^2 E_v / dk^2} > 0$$
+
+::: {.callout-note}
+## Makna Fisik Massa Efektif
+Massa efektif tidak mengubah massa asli elektron, melainkan menggambarkan seberapa mudah pembawa muatan dipercepat oleh gaya luar di dalam potensial periodik kristal. Semakin tajam kelengkungan kurva $E(k)$, semakin kecil massa efektifnya.
+:::
+
+![Konsep massa efektif elektron ($m_e^*$) di minimum pita konduksi dan massa efektif *hole* ($m_h^*$) di maksimum pita valensi.](images/bab2_massa_efektif.png){width=90%}
+
+### Mobilitas, Waktu Relaksasi Momentum ($\tau$), dan Arus *Drift*
+
+Saat diberi medan listrik $E$, pembawa muatan bergerak dengan kecepatan *drift* rata-rata $v_d$:
+
+$$v_d = \mu E, \qquad \mu = \frac{e\tau}{m^*}$$
+
+dengan $\mu$ adalah **mobilitas** ($\text{m}^2/\text{V}\cdot\text{s}$) dan $\tau$ adalah **waktu relaksasi momentum**, yaitu waktu rata-rata pembawa muatan bergerak bebas sebelum mengalami tumbukan (hamburan dengan fonon, pengotor, atau cacat kisi).
+
+- Elektron bergerak **berlawanan** arah medan listrik ($v_{d,n} = -\mu_n E$).
+- *Hole* bergerak **searah** medan listrik ($v_{d,p} = \mu_p E$).
+- **Rapat arus *drift* total:**
+  $$J_{\text{drift}} = \left(n e \mu_n + p e \mu_p\right) E = \left(\frac{n e^2 \tau_n}{m_e^*} + \frac{p e^2 \tau_p}{m_h^*}\right) E$$
+
+![Hubungan mobilitas $\mu$, waktu relaksasi momentum $\tau$, dan rapat arus *drift* akibat medan listrik.](images/bab2_mobilitas_tau_drift.png){width=95%}
+
+### Arus Difusi dan Rapat Arus Total
+
+Selain arus *drift* akibat medan listrik, **perbedaan konsentrasi pembawa muatan** (gradien $\frac{dn}{dx}$ atau $\frac{dp}{dx}$) menyebabkan **arus difusi** dari daerah berkonsentrasi tinggi ke rendah sesuai **Hukum Fick** ($\Gamma = -D\frac{dC}{dx}$):
+
+$$J_{n,\text{dif}} = e D_n \frac{dn}{dx}, \qquad J_{p,\text{dif}} = -e D_p \frac{dp}{dx}$$
+
+![Mekanisme arus difusi berdasarkan Hukum Fick beserta arah gerak partikel dan arus konvensional untuk elektron dan *hole*.](images/bab2_arus_difusi.png){width=95%}
+
+Jika terdapat medan listrik **dan** gradien konsentrasi secara bersamaan, **rapat arus total** merupakan gabungan arus *drift* dan difusi:
+
+$$J_n = e n \mu_n E + e D_n \frac{dn}{dx}, \qquad J_p = e p \mu_p E - e D_p \frac{dp}{dx}$$
+
+$$J = J_n + J_p = e(n\mu_n + p\mu_p)E + e D_n\frac{dn}{dx} - e D_p\frac{dp}{dx}$$
+
+Untuk kondisi konsentrasi seragam ($\frac{dn}{dx} = \frac{dp}{dx} = 0$), berlaku Hukum Ohm mikroskopik $J = \sigma E$ dengan konduktivitas listrik:
+
+$$\sigma = e(n\mu_n + p\mu_p)$$
+
+---
+
+## Semikonduktor Intrinsik
+
+**Semikonduktor intrinsik** adalah semikonduktor murni tanpa atom pengotor (*doping*). Pada suhu $T = 0\text{ K}$, pita valensi penuh dan pita konduksi kosong sehingga tidak ada arus neto. Pada $T > 0\text{ K}$, setiap elektron yang tereksitasi ke pita konduksi selalu menciptakan satu *hole* di pita valensi, sehingga konsentrasi elektron dan *hole* selalu sama:
+
+$$n = p = n_i$$
+
+### Konsentrasi Pembawa Muatan ($n, p$, dan $n_i$)
+
+Jumlah pembawa muatan diperoleh dari integral hasil kali rapat keadaan (*density of states*, $g(E)$) dan fungsi distribusi Fermi–Dirac $f(E)$. Dengan pendekatan Boltzmann ($E - E_F \gg k_B T$):
+
+$$n = N_c \exp\!\left(-\frac{E_c - E_F}{k_B T}\right), \qquad p = N_v \exp\!\left(-\frac{E_F - E_v}{k_B T}\right)$$
+
+dengan rapat keadaan efektif di tepi pita konduksi ($N_c$) dan valensi ($N_v$):
+
+$$N_c = 2\left(\frac{2\pi m_e^* k_B T}{h^2}\right)^{3/2}, \qquad N_v = 2\left(\frac{2\pi m_h^* k_B T}{h^2}\right)^{3/2}$$
+
+Dengan mengalikan $n \cdot p = n_i^2$, faktor $E_F$ saling menghilangkan dan diperoleh **konsentrasi pembawa muatan intrinsik ($n_i$)** yang hanya bergantung pada sifat material ($m_e^*, m_h^*, E_g = E_c - E_v$) dan temperatur $T$:
+
+$$n_i = 2\left(\frac{k_B T}{2\pi \hbar^2}\right)^{3/2} (m_e^* m_h^*)^{3/4} \exp\!\left(-\frac{E_g}{2 k_B T}\right)$$
+
+Konduktivitas listrik semikonduktor intrinsik menjadi:
+
+$$\sigma = e n_i (\mu_e + \mu_h)$$
+
+### Posisi Tingkat Energi Fermi Intrinsik ($E_F$)
+
+Dengan menyamakan $n = p$, diperoleh posisi tingkat energi Fermi pada semikonduktor intrinsik:
+
+$$E_F = \frac{E_c + E_v}{2} + \frac{3}{4} k_B T \ln\!\left(\frac{m_h^*}{m_e^*}\right)$$
+
+- Jika $m_h^* = m_e^*$, maka $E_F$ berada **tepat di tengah celah pita** ($E_F = \frac{E_c + E_v}{2} \approx \frac{E_g}{2}$ bila $E_v = 0$).
+- Jika $m_h^* > m_e^*$, $E_F$ sedikit bergeser ke arah pita konduksi ($E_c$).
+- Jika $m_h^* < m_e^*$, $E_F$ sedikit bergeser ke arah pita valensi ($E_v$).
+
+![Posisi tingkat energi Fermi ($E_F$) pada semikonduktor intrinsik yang berada hampir di tengah celah energi.](images/bab2_posisi_fermi_intrinsik.png){width=80%}
+
+---
+
+## Semikonduktor Ekstrinsik (*Doping*)
+
+**Semikonduktor ekstrinsik** diperoleh dengan menambahkan sedikit atom pengotor (*dopant*) ke dalam semikonduktor intrinsik untuk meningkatkan konduktivitas secara drastis dan mengendalikan jenis pembawa muatan mayoritasnya.
+
+### Perbandingan Tipe-$n$ (Donor) dan Tipe-$p$ (Akseptor)
+
+| Karakteristik | Semikonduktor Tipe-$n$ | Semikonduktor Tipe-$p$ |
+|---|---|---|
+| **Atom pengotor (*dopant*)** | Valensi 5 (**donor**): $\text{P, As, Sb, Bi}$ | Valensi 3 (**akseptor**): $\text{B, Al, Ga, In}$ |
+| **Mekanisme pembawa muatan** | 1 elektron berlebih mudah lepas menjadi elektron bebas | Kekurangan 1 elektron pada ikatan kovalen membentuk *hole* |
+| **Pembawa mayoritas** | Elektron ($n \gg p$) | *Hole* ($p \gg n$) |
+| **Pembawa minoritas** | *Hole* | Elektron |
+| **Tingkat energi baru** | Tingkat donor $E_D$ dekat pita konduksi | Tingkat akseptor $E_A$ dekat pita valensi |
+| **Pergeseran energi Fermi ($E_F$)** | Bergeser mendekati pita konduksi: $E_F = E_C - k_B T \ln\!\left(\frac{N_C}{n}\right)$ | Bergeser mendekati pita valensi: $E_F = E_V + k_B T \ln\!\left(\frac{N_V}{p}\right)$ |
+| **Konduktivitas aproksimasi** | $\sigma \approx e n \mu_n$ | $\sigma \approx e p \mu_p$ |
+
+![Ringkasan perbandingan semikonduktor ekstrinsik tipe-$n$ (donor) dan tipe-$p$ (akseptor) beserta pergeseran tingkat Fermi $E_F$.](images/bab2_ekstrinsik_ringkasan.png){width=95%}
+
+---
+
+## Sambungan $p\text{-}n$ (*p–n Junction*)
+
+**Sambungan $p\text{-}n$** terbentuk ketika daerah semikonduktor tipe-$p$ dan tipe-$n$ dipertemukan, menjadi komponen dasar dioda, LED, sel surya, dan transistor.
+
+### Pembentukan Daerah Deplesi dan Kesetimbangan (Tanpa Bias)
+
+Ketika sisi $p$ dan $n$ bertemu tanpa tegangan luar:
+
+1. **Kondisi awal:** sisi $p$ kaya *hole*, sisi $n$ kaya elektron.
+2. **Difusi pembawa muatan:** elektron berdifusi dari $n \to p$ dan *hole* berdifusi dari $p \to n$.
+3. **Rekombinasi:** elektron dan *hole* yang bertemu di sekitar perbatasan saling berekombinasi, sehingga pembawa muatan bebas habis di zona tersebut.
+4. **Terbentuk daerah deplesi & medan listrik internal:** di sisi $p$ tertinggal ion akseptor bermuatan negatif ($A^-$) dan di sisi $n$ tertinggal ion donor bermuatan positif ($D^+$). Keduanya membangkitkan **medan listrik internal $\vec{E}$** (berarah dari $n$ ke $p$) dan **potensial penghalang ($V_b$)** yang menghalangi difusi lebih lanjut.
+
+![Empat tahapan pembentukan daerah deplesi dan medan listrik internal pada sambungan $p\text{-}n$ tanpa medan listrik eksternal.](images/bab2_deplesi_pembentukan.png){width=90%}
+
+Pada kondisi **kesetimbangan** (tanpa bias eksternal), arus difusi ($J_d$) yang mendorong pembawa mayoritas melintasi sambungan tepat diimbangi oleh arus *drift* ($J_{dr}$) akibat medan listrik internal $\vec{E}$:
+
+$$J = J_d + J_{dr} = 0 \implies J_d = -J_{dr}$$
+
+![Keseimbangan antara arus difusi ($J_d$) dan arus *drift* ($J_{dr}$) pada sambungan $p\text{-}n$ tanpa bias eksternal.](images/bab2_arus_kesetimbangan_pn.png){width=90%}
+
+### Kondisi *Forward Bias* dan *Reverse Bias*
+
+Pemberian tegangan eksternal mengubah lebar daerah deplesi dan besar potensial penghalang sehingga sambungan $p\text{-}n$ bersifat sebagai **penyearah arus** (dioda):
+
+- ***Forward Bias* (Bias Maju):** sisi $p$ dihubungkan ke kutub **positif ($+$)** baterai dan sisi $n$ ke kutub **negatif ($-$)**. Medan eksternal melawan medan internal $\implies$ daerah deplesi **menyempit**, potensial penghalang turun, dan **arus maju besar mudah mengalir**.
+- ***Reverse Bias* (Bias Mundur):** sisi $p$ dihubungkan ke kutub **negatif ($-$)** baterai dan sisi $n$ ke kutub **positif ($+$)**. Pembawa mayoritas ditarik menjauhi sambungan $\implies$ daerah deplesi **melebar**, potensial penghalang naik, dan **arus hampir tidak mengalir** (hanya ada arus bocor sangat kecil dari pembawa minoritas).
+
+![Kondisi *Forward Bias* pada sambungan $p\text{-}n$: daerah deplesi menyempit dan arus mengalir dengan mudah.](images/bab2_forward_bias.png){width=90%}
+
+![Kondisi *Reverse Bias* pada sambungan $p\text{-}n$: daerah deplesi melebar dan arus mayoritas terhambat.](images/bab2_reverse_bias.png){width=90%}

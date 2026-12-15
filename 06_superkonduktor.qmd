@@ -1,0 +1,160 @@
+# Superkonduktor
+
+Bab ini membahas fenomena **superkonduktivitas** dari sisi eksperimen dan teori: penemuan resistansi nol oleh Kamerlingh Onnes, **Efek Meissner** (diamagnetisme sempurna), perbandingan konduktor sempurna vs superkonduktor, perkembangan superkonduktor suhu tinggi, **Teori BCS** (pasangan Cooper dan celah energi), **Teori London** (persamaan London I & II serta kedalaman penetrasi $\lambda_L$), serta penghancuran superkonduktivitas oleh medan magnet kritis ($B_c$).
+
+---
+
+## Penemuan Eksperimental: Resistansi Nol & Efek Meissner
+
+### Latar Belakang Fisika Suhu Rendah (1911)
+
+Pada awal abad ke-20, muncul pertanyaan mendasar mengenai perilaku resistansi logam saat suhu mendekati nol mutlak ($0\ \text{K}$):
+
+- **Prediksi Lord Kelvin:** elektron akan "membeku" (mobilitas nol), sehingga resistansi menuju tak hingga ($R \to \infty$).
+- **Prediksi Paul Drude:** elektron sebagai gas elektron mengalami penurunan hamburan secara bertahap, sehingga resistansi mendekati nol secara mulus ($R \to 0$).
+
+Setelah berhasil mencairkan helium pada tahun 1908 (titik didih $4{,}22\ \text{K}$), **Heike Kamerlingh Onnes** pada tahun **1911** mengukur resistansi merkuri ($\text{Hg}$) sangat murni dan menemukan fenomena tak terduga: pada suhu kritis **$T_c \approx 4{,}2\ \text{K}$**, resistansi $\text{Hg}$ **anjlok secara tiba-tiba menjadi nol** (di bawah batas ukur $\sim 10^{-5}\ \Omega$). Keadaan ini disebut **superkonduktivitas**.
+
+![Penemuan superkonduktivitas pada merkuri ($\text{Hg}$) oleh Kamerlingh Onnes (1911) dengan penurunan tajam resistansi pada $T_c = 4{,}2\ \text{K}$.](images/bab6_sejarah_hg.png){width=95%}
+
+### Efek Meissner (1933) dan Arus Super
+
+Pada tahun **1933**, **Meissner dan Ochsenfeld** menemukan bahwa superkonduktor tidak sekadar memiliki resistansi nol ($\rho = 0$), melainkan juga bersifat **diamagnetik sempurna** ($\chi \approx -1$): ketika didinginkan hingga $T < T_c$ di dalam medan magnet eksternal, **seluruh fluks magnetik diusir (dieksklusi) dari bagian dalam material**.
+
+![Efek Meissner: eksklusi medan magnet dari dalam superkonduktor pada $T < T_c$ dengan suseptibilitas $\chi \approx -1$.](images/bab6_efek_meissner.png){width=95%}
+
+Mekanisme pengusiran fluks ini terjadi karena terbentuknya **arus super ($I_s$)** di permukaan superkonduktor yang menghasilkan medan induksi $\mathbf{B}_{\text{ind}}$ tepat berlawanan arah dengan medan luar $\mathbf{B}_{\text{ext}}$:
+
+$$\mathbf{B}_{\text{total}} = \mathbf{B}_{\text{ext}} + \mathbf{B}_{\text{ind}} \approx 0$$
+
+![Pembentukan arus super permukaan ($I_s$) yang menghasilkan $\mathbf{B}_{\text{ind}}$ berlawanan dengan $\mathbf{B}_{\text{ext}}$ sehingga $\mathbf{B}_{\text{total}} \approx 0$.](images/bab6_arus_super.png){width=95%}
+
+Akibat sifat diamagnetik sempurna ini, superkonduktor cenderung bergerak menjauhi daerah medan magnet kuat. Saat gaya tolak magnetik ke atas mengimbangi gaya gravitasi, terjadi **levitasi magnetik** (superkonduktor dapat melayang di atas magnet).
+
+![Prinsip levitasi magnetik superkonduktor akibat efek Meissner dan gradien medan magnet.](images/bab6_levitasi_magnetik.png){width=95%}
+
+### Konduktor Sempurna ($\rho = 0$) vs Superkonduktor ($T < T_c$)
+
+Penting untuk membedakan **konduktor sempurna hipotetis** ($\rho = 0$) dengan **superkonduktor**:
+
+- Dari Hukum Ohm $\mathbf{E} = \rho \mathbf{j}$, jika $\rho = 0$ maka $\mathbf{E} = 0$.
+- Melalui hukum Faraday ($\nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}$), hal ini hanya menyiratkan $\frac{\partial \mathbf{B}}{\partial t} = 0$ (fluks magnetik di dalam bahan *tidak berubah terhadap waktu*, sehingga jika medan luar sudah ada sebelumnya, medan tetap terperangkap).
+- Sebaliknya, pada **superkonduktor**, keadaan $\mathbf{B}_{\text{total}} \approx 0$ selalu tercapai di bawah $T_c$ terlepas dari riwayat pemberian medan (**Efek Meissner**).
+
+![Perbandingan respons fluks magnetik antara konduktor sempurna ($\rho = 0$) dan superkonduktor ($T < T_c$).](images/bab6_konduktor_sempurna_vs_sc.png){width=95%}
+
+---
+
+## Material Superkonduktor & Perkembangannya
+
+### Unsur Superkonduktor dan Mengapa Feromagnetik Sulit Menjadi Superkonduktor
+
+Tidak semua logam dapat menjadi superkonduktor. Bahkan **konduktor terbaik** pada suhu ruang (seperti $\text{Cu}, \text{Ag}, \text{Au}$) dan **unsur feromagnetik** ($\text{Fe}, \text{Co}, \text{Ni}$) tidak bersifat superkonduktor konvensional. Di antara seluruh unsur pada tekanan atmosfer, **Niobium ($\text{Nb}$)** memiliki $T_c$ tertinggi ($9{,}2\ \text{K}$).
+
+Alasan **bahan feromagnetik** sulit menjadi superkonduktor konvensional adalah adanya kompetisi orientasi spin:
+- **Feromagnetisme** memaksa spin elektron tersusun **sejajar** akibat interaksi pertukaran (*exchange splitting*).
+- **Superkonduktivitas konvensional** membutuhkan **pasangan Cooper** bertipe singlet dengan **spin berlawanan** $(\mathbf{k}\uparrow, -\mathbf{k}\downarrow)$. Medan magnet internal yang kuat memutus pasangan Cooper tersebut.
+
+![Kompetisi antara feromagnetisme (spin sejajar) dan superkonduktivitas konvensional (pasangan Cooper spin berlawanan).](images/bab6_feromagnetik_vs_sc.png){width=95%}
+
+Selain logam (konduktor), material **semikonduktor** (mis. $\text{Si:B}$, $\text{SrTiO}_3$) dan **isolator** (mis. diamond terdoping boron, $\text{H}_3\text{S}$ bertekanan sangat tinggi) juga dapat menjadi superkonduktor melalui **doping berat** atau **tekanan tinggi** yang memodifikasi keadaan elektroniknya agar pasangan Cooper dapat terbentuk.
+
+![Tiga kelompok material (konduktor, semikonduktor, dan isolator) yang dapat mencapai keadaan superkonduktor melalui pendinginan, doping, atau tekanan tinggi.](images/bab6_material_superkonduktor.png){width=95%}
+
+### Superkonduktor Suhu Tinggi (*High-$T_c$ Superconductors*)
+
+- **1986:** **Georg Bednorz dan K. Alex Müller** (Nobel 1987) menemukan superkonduktivitas suhu tinggi pada oksida tembaga (**kuprat**, seperti $\text{La}_{2-x}\text{Sr}_x\text{CuO}_4$ dan kemudian $\text{YBa}_2\text{Cu}_3\text{O}_{7-\delta}$ dengan $T_c > 90\ \text{K}$, melampaui titik didih nitrogen cair $77\ \text{K}$).
+- Kelas lain mencakup superkonduktor **berbasis besi (*iron-based*)** (2008, mis. $\text{LaOFeAs}$, $\text{FeSe}$) serta **hidrida bertekanan sangat tinggi** (seperti $\text{H}_3\text{S}$ dan $\text{LaH}_{10}$ pada $>150\ \text{GPa}$ yang mendekati suhu ruang). Mekanisme superkonduktor suhu tinggi (kuprat) masih menjadi topik riset aktif karena tidak sepenuhnya dijelaskan oleh teori BCS standar.
+
+---
+
+## Teori Mikroskopis Superkonduktivitas
+
+### 1. Model Dua Fluida (Gorter–Casimir, 1934)
+
+Untuk menjelaskan sifat termodinamika superkonduktor, **Gorter dan Casimir** memodelkan elektron di bawah $T_c$ terdiri atas dua komponen:
+- **Elektron normal ($N_n$):** berperilaku seperti elektron bebas pada logam biasa (mengalami hamburan).
+- **Elektron super ($N_s$):** memiliki entropi nol dan mengalir tanpa hamburan.
+
+Fraksi kerapatan elektron super bergantung pada suhu menurut hubungan empiris:
+
+$$N_s(T) = N \left[1 - \left(\frac{T}{T_c}\right)^4\right]$$
+
+### 2. Teori BCS & Pasangan Cooper (1957)
+
+Pada tahun **1957**, **John Bardeen, Leon Cooper, dan John Robert Schrieffer** (Nobel Fisika 1972) merumuskan **Teori BCS** untuk superkonduktor konvensional:
+
+1. **Interaksi Elektron–Fonon:** elektron yang bergerak melalui kisi ion positif menarik ion-ion kisi (menggetarkan kisi / memancarkan **fonon**), menciptakan daerah bermuatan positif sesaat (distorsi kisi).
+2. **Pembentukan Pasangan Cooper:** elektron kedua dengan momentum dan spin berlawanan $(\mathbf{k}\uparrow, -\mathbf{k}\downarrow)$ tertarik oleh distorsi positif tersebut, sehingga kedua elektron terikat secara efektif membentuk **pasangan Cooper**.
+3. **Kondensasi Bosonik:** karena spin totalnya nol, pasangan Cooper berperilaku seperti **boson** (tidak dibatasi prinsip larangan Pauli) dan dapat berkondensasi ke dalam satu keadaan kuantum koheren bersama, menghasilkan arus listrik tanpa hamburan ($\rho = 0$).
+
+![Mekanisme pembentukan pasangan Cooper melalui kopling elektron–fonon dalam Teori BCS beserta perubahan suseptibilitas magnetik $\chi(T)$.](images/bab6_teori_bcs_cooper.png){width=95%}
+
+### 3. Celah Energi (*Energy Gap*) Superkonduktor
+
+Akibat terbentuknya pasangan Cooper, muncul **celah energi ($E_g = 2\Delta$)** di sekitar tingkat Fermi ($\varepsilon_F$), yang menyatakan energi minimum untuk memutus satu pasangan Cooper menjadi dua kuasipartikel elektron normal:
+
+- Pada $T = 0\ \text{K}$, nilai celah energi sangat kecil, sekitar $E_g(0) \sim 10^{-4}\ \varepsilon_F$, dengan prediksi Teori BCS:
+  $$\Delta_0 = 1{,}76\,k_B T_c \quad \Longleftrightarrow \quad E_g(0) = 2\Delta_0 \approx 3{,}52\,k_B T_c$$
+- Seiring kenaikan suhu, celah energi mengecil dan **hilang menjadi nol pada $T = T_c$**, mengikuti pendekatan:
+  $$\Delta(T) \approx \Delta_0 \tanh\left(1{,}74 \sqrt{\frac{T_c}{T} - 1}\right)$$
+
+![Konsep celah energi $E_g = 2\Delta$ pada superkonduktor dan perbandingan kurva eksperimen $E_g(T)/E_g(0)$ terhadap prediksi Teori BCS.](images/bab6_celah_energi.png){width=95%}
+
+---
+
+## Teori London dan Kedalaman Penetrasi ($\lambda_L$)
+
+Pada tahun **1935**, **Fritz dan Heinz London** merumuskan teori fenomenologis untuk menjelaskan resistansi nol dan efek Meissner.
+
+### Persamaan London I (Respons terhadap Medan Listrik)
+
+Elektron super bermassa $m$ dan bermuatan $-e$ dengan kerapatan $N_s$ dipercepat oleh medan listrik tanpa hamburan:
+
+$$m \frac{d\mathbf{V}_s}{dt} = -e\mathbf{E}, \qquad \mathbf{J}_s = N_s(-e)\mathbf{V}_s \implies \frac{d\mathbf{J}_s}{dt} = \frac{N_s e^2}{m}\mathbf{E}$$
+
+Pada keadaan tunak (*steady state*, $\frac{d\mathbf{J}_s}{dt} = 0$), diperoleh **$\mathbf{E} = 0$** di dalam superkonduktor (**Persamaan London I**).
+
+![Ilustrasi pembentukan arus super dan perkembangan rapat arus $\mathbf{J}_s$ terhadap waktu dalam Teori London.](images/bab6_teori_london.png){width=95%}
+
+### Persamaan London II (Penjelasan Efek Meissner)
+
+Jika Persamaan London I hanya digabung dengan hukum Faraday, diperoleh $\dot{\mathbf{B}} = -\frac{m}{N_s e^2}\nabla \times \dot{\mathbf{J}}_s$, yang hanya berarti $\dot{\mathbf{B}} = 0$ (tidak cukup untuk memaksa $\mathbf{B} = 0$). Oleh karena itu, London bersaudara mengajukan **Persamaan London II**:
+
+$$\mathbf{B} = -\frac{m}{N_s e^2} \nabla \times \mathbf{J}_s$$
+
+Dengan mengeliminasi $\mathbf{J}_s$ menggunakan hukum Ampère ($\nabla \times \mathbf{B} = \mu_0 \mathbf{J}_s$) dan identitas vektor $\nabla \times (\nabla \times \mathbf{B}) = -\nabla^2 \mathbf{B}$ (karena $\nabla \cdot \mathbf{B} = 0$), diperoleh:
+
+$$\nabla^2 \mathbf{B} = \frac{\mu_0 N_s e^2}{m} \mathbf{B} = \frac{1}{\lambda_L^2} \mathbf{B}$$
+
+### Kedalaman Penetrasi London ($\lambda_L$)
+
+Untuk permukaan superkonduktor di bidang $yz$ ($x = 0$) dengan medan eksternal $B_0$ sejajar sumbu-$y$, solusi persamaan diferensial di atas menunjukkan **peluruhan eksponensial medan magnet ke dalam material**:
+
+$$B_y(x) = B_0\,e^{-x/\lambda_L}, \qquad \lambda_L = \sqrt{\frac{m}{\mu_0 N_s e^2}}$$
+
+dengan $\lambda_L$ adalah **kedalaman penetrasi London**, yaitu jarak karakteristik ketika medan magnet berkurang menjadi $1/e$ ($\approx 37\%$) dari nilainya di permukaan. Nilainya berkisar $\sim 20\text{–}100\ \text{nm}$ pada superkonduktor konvensional dan $\sim 100\text{–}500\ \text{nm}$ pada superkonduktor suhu tinggi, sehingga pada sampel makroskopis bagian dalam superkonduktor praktis bebas medan magnet ($B \approx 0$).
+
+![Peluruhan eksponensial medan magnet di dekat permukaan superkonduktor pada skala kedalaman penetrasi London ($\lambda_L$) beserta nilai tipikalnya.](images/bab6_kedalaman_penetrasi.png){width=95%}
+
+---
+
+## Medan Magnet Kritis ($B_c$) dan Superkonduktor Tipe I
+
+Meskipun tahan terhadap medan lemah, **medan magnet yang terlalu kuat akan menghancurkan keadaan superkonduktor** dan mengembalikannya ke fase normal. Pada **Superkonduktor Tipe I**, batas medan kritis $B_c(T)$ bergantung pada suhu menurut hubungan parabolik:
+
+$$B_c(T) = B_c(0)\left[1 - \left(\frac{T}{T_c}\right)^2\right]$$
+
+- Untuk $H < H_c$ (pada $T < T_c$): material berada dalam keadaan Meissner sempurna ($-\mu_0 M$ meningkat linier dengan $H$).
+- Saat $H$ mencapai $H_c$: superkonduktivitas hilang secara tiba-tiba dan material kembali ke keadaan normal ($M \approx 0$).
+- **Pengaruh pengotor (*impurity*):** pengotor **magnetik** (seperti $\text{Fe}$ atau $\text{Gd}$) sangat efektif menurunkan $T_c$ karena memutus pasangan Cooper, sedangkan pengotor nonmagnetik hampir tidak memengaruhi $T_c$.
+
+![Diagram fase $B\text{–}T$ dan batas medan kritis $B_c(T)$ pada Superkonduktor Tipe I serta pengaruh pengotor magnetik terhadap $T_c$.](images/bab6_medan_kritis_tipe1.png){width=95%}
+
+::: {.callout-tip}
+## Ringkasan Intisari Bab 6
+- Superkonduktor dicirikan oleh dua syarat utama di bawah $T_c$: **resistansi nol ($\rho = 0$)** dan **Efek Meissner ($\chi \approx -1$, eksklusi fluks magnetik)**.
+- Dalam **Teori BCS**, interaksi elektron–fonon mengikat dua elektron berlawanan spin menjadi **pasangan Cooper** (boson) yang berkondensasi tanpa hamburan dan membuka **celah energi $E_g = 2\Delta$** ($\Delta_0 = 1{,}76\,k_B T_c$).
+- **Teori London** menjelaskan bahwa medan magnet tidak langsung nol di permukaan, melainkan meluruh eksponensial $B(x) = B_0 e^{-x/\lambda_L}$ dengan skala **kedalaman penetrasi $\lambda_L = \sqrt{m / (\mu_0 N_s e^2)}$**.
+- Pada **Superkonduktor Tipe I**, medan magnet melebihi **medan kritis $B_c(T)$** merusak keadaan superkonduktor secara tiba-tiba.
+:::

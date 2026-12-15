@@ -1,0 +1,32 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Fisika Zat Padat: Rangkuman Materi"
+  subtitle: "Elektron dalam Zat Padat, Semikonduktor, Material Dielektrik, Ferroelektrik & Piezoelektrik, Sifat Magnetik, dan Superkonduktor"
+  date: today
+  sidebar:
+    style: docked
+    search: true
+    collapse-level: 2
+  chapters:
+    - index.qmd
+    - 01_elektron_zat_padat.qmd
+    - 02_semikonduktor.qmd
+    - 03_material_dielektrik.qmd
+    - 04_ferroelektrik_piezoelektrik.qmd
+    - 05_sifat_magnetik.qmd
+    - 06_superkonduktor.qmd
+
+lang: id
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    html-math-method: mathjax
+    fig-align: center
+    smooth-scroll: true

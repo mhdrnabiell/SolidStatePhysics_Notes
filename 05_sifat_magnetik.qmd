@@ -1,0 +1,220 @@
+# Sifat Magnetik Zat Padat
+
+Bab ini membahas asal-usul kemagnetan pada tingkat atomik (momen dipol orbital dan spin elektron), besaran makroskopis magnetisasi serta kaitannya dengan sifat dielektrik, klasifikasi material magnetik (**diamagnetik**, **paramagnetik**, **feromagnetik**, **antiferomagnetik**, dan **ferrimagnetik**), teori klasik Langevin, interaksi pertukaran (*exchange interaction*), hukum Curie–Weiss, serta struktur domain dan kurva histeresis magnetik.
+
+---
+
+## Analogi Sifat Dielektrik dan Sifat Magnetik
+
+Respons material terhadap medan magnet ($\mathbf{H}$) memiliki analogi langsung dengan respons material dielektrik terhadap medan listrik ($\mathbf{E}$):
+
+| Sifat Dielektrik | Sifat Magnetik | Makna Fisis |
+|---|---|---|
+| Medan listrik $\mathbf{E}$ | Medan magnet $\mathbf{H}$ ($\text{A/m}$) | Medan eksternal penggerak |
+| Polarisasi listrik $\mathbf{P}$ | Magnetisasi $\mathbf{M}$ ($\text{A/m}$) | Momen dipol terinduksi/terarah per satuan volume |
+| Suseptibilitas listrik $\chi_e = \frac{P}{\varepsilon_0 E}$ | Kerentanan magnetik $\chi_m = \frac{M}{H}$ | Ukuran seberapa mudah material termagnetisasi |
+| Permitivitas $\varepsilon = \varepsilon_0 \varepsilon_r$ | Permeabilitas $\mu = \mu_0 \mu_r$ ($\text{T}\cdot\text{m/A}$) | Kemampuan medium melewatkan fluks |
+| Pergeseran listrik $\mathbf{D} = \varepsilon_0 \mathbf{E} + \mathbf{P}$ | Induksi magnetik $\mathbf{B} = \mu_0 (\mathbf{H} + \mathbf{M})$ ($\text{T}$) | Medan total di dalam material |
+
+Dari hubungan $\mathbf{M} = \chi_m \mathbf{H}$ dan $\mathbf{B} = \mu \mathbf{H}$, diperoleh kaitan antara permeabilitas relatif ($\mu_r$) dan kerentanan magnetik ($\chi_m$):
+
+$$\mu_r = \frac{\mu}{\mu_0} = 1 + \chi_m$$
+
+dengan $\mu_0 = 4\pi \times 10^{-7}\ \text{T}\cdot\text{m/A}$ adalah permeabilitas vakum.
+
+---
+
+## Asal Kemagnetan pada Material
+
+### Model Klasik: Model Gilbert dan Loop Arus
+
+Secara klasik, momen dipol magnetik dapat dipahami melalui dua pendekatan yang ekuivalen pada jarak jauh:
+
+1. **Model Gilbert:** magnet dipandang sebagai pasangan dua kutub berlawanan ($\pm q_m$) yang terpisah sejauh $\mathbf{d}$ (dari kutub selatan $S$ ke utara $N$):
+   $$\boldsymbol{\mu}_m = q_m \mathbf{d}$$
+   *(Catatan: $q_m$ hanyalah besaran efektif karena monopol magnetik bebas belum pernah ditemukan.)*
+2. **Model Loop Arus:** sebuah loop berarus listrik $I$ dengan luas penampang $A$ menghasilkan momen dipol magnetik:
+   $$\boldsymbol{\mu} = I A \hat{\mathbf{n}}$$
+   dengan arah ditentukan oleh kaidah tangan kanan (satuan $\text{A}\cdot\text{m}^2$ atau $\text{J/T}$).
+
+![Model Gilbert untuk momen dipol magnetik dan analoginya dengan dipol listrik.](images/bab5_model_gilbert.png){width=95%}
+
+### Asal Mikroskopis: Momen Orbital dan Spin Elektron
+
+Pada tingkat atomik, kemagnetan material berasal dari **gerak orbital elektron** mengelilingi inti dan **spin intrinsik elektron**:
+
+$$\boldsymbol{\mu}_{\text{total}} = \boldsymbol{\mu}_L + \boldsymbol{\mu}_S$$
+
+![Asal kemagnetan pada material yang bersumber dari spin dan gerak orbital elektron.](images/bab5_asal_kemagnetan.png){width=95%}
+
+Secara kuantum, momen dipol magnetik berbanding lurus namun **berlawanan arah** dengan momentum sudutnya ($\boldsymbol{\mu} = \gamma \mathbf{J}$, dengan $\gamma$ adalah **rasio giromagnetik** dan tanda negatif berasal dari muatan elektron $-e$):
+
+- **Momen dipol magnetik orbital:**
+  $$\boldsymbol{\mu}_L = -\frac{e}{2m_e}\mathbf{L} \implies |\boldsymbol{\mu}_L| = \mu_B \sqrt{L(L+1)}, \qquad \gamma_L = -\frac{e}{2m_e}$$
+- **Momen dipol magnetik spin:**
+  $$\boldsymbol{\mu}_S = -g_S\frac{e}{2m_e}\mathbf{S} \implies |\boldsymbol{\mu}_S| = g_S \mu_B \sqrt{S(S+1)}, \qquad \gamma_S \approx -\frac{e}{m_e} \approx 2\gamma_L$$
+  dengan faktor Landé spin $g_S \approx 2$ dan satu elektron memiliki $S = 1/2$.
+- **Magneton Bohr ($\mu_B$):** skala dasar momen magnetik elektron:
+  $$\mu_B = \frac{e\hbar}{2m_e} \approx 9{,}3 \times 10^{-24}\ \text{J/T}$$
+
+![Rumusan momen dipol magnetik orbital, spin, dan definisi Magneton Bohr.](images/bab5_momen_dipol_kuantum.png){width=95%}
+
+### Kopling $L\text{–}S$ dan Aturan Hund
+
+Untuk atom berelektron banyak pada kulit terluar yang belum penuh, momentum sudut orbital total $\mathbf{L}$ dan spin total $\mathbf{S}$ bergabung membentuk momentum sudut total $\mathbf{J} = \mathbf{L} + \mathbf{S}$:
+
+$$|\boldsymbol{\mu}_J| = g_J \mu_B \sqrt{J(J+1)}, \qquad g_J = 1 + \frac{J(J+1) + S(S+1) - L(L+1)}{2J(J+1)}$$
+
+Penentuan nilai $S$, $L$, dan $J$ pada keadaan dasar mengikuti **Aturan Hund**:
+
+1. Maksimalkan spin total $S$ sesuai prinsip larangan Pauli.
+2. Maksimalkan momentum sudut orbital total $L$ selama konsisten dengan aturan (1).
+3. Tentukan $J$ berdasarkan pengisian subkulit:
+   - Kurang dari setengah penuh: $J = |L - S|$ (contoh: $\text{Ce}^{3+}$ dengan $4f^1 \implies S=\frac{1}{2}, L=3, J=\frac{5}{2}, g_J=\frac{6}{7}, |\boldsymbol{\mu}| \approx 2{,}54\,\mu_B$).
+   - Lebih dari setengah penuh: $J = L + S$ (untuk tepat setengah penuh seperti $\text{Mn}^{2+}$ dengan $3d^5$, $L=0$ sehingga $J=S=\frac{5}{2}, g_J=2, |\boldsymbol{\mu}| \approx 5{,}92\,\mu_B$).
+
+Secara makroskopis, **magnetisasi ($\mathbf{M}$)** adalah resultan momen dipol magnetik seluruh atom per satuan volume:
+
+$$\mathbf{M} = \frac{1}{V} \sum_i \boldsymbol{\mu}_i$$
+
+---
+
+## Klasifikasi Material Magnetik
+
+Berdasarkan tanda dan besar kerentanan magnetik ($\chi_m$) serta permeabilitas relatif ($\mu_r$), material dikelompokkan menjadi tiga kategori dasar:
+
+![Perbandingan respons momen magnetik pada material diamagnetik, paramagnetik, dan feromagnetik saat $H=0$ dan $H \neq 0$.](images/bab5_klasifikasi_material.png){width=95%}
+
+| Jenis Material | Nilai $\chi_m$ dan $\mu_r$ | Respons terhadap Medan Luar $\mathbf{H}$ | Contoh Material |
+|---|---|---|---|
+| **Diamagnetik** | $\chi_m < 0$ (kecil), $\mu_r < 1$ | Momen terinduksi berlawanan arah $\mathbf{H}$; **ditolak lemah** (garis medan lebih jarang di dalam bahan) | $\text{Bi}, \text{Cu}, \text{Ag}, \text{Au}, \text{Si}$, air, superkonduktor ($\chi_m = -1$, $\mu_r = 0$) |
+| **Paramagnetik** | $\chi_m > 0$ (kecil), $\mu_r > 1$ | Momen permanen cenderung searah $\mathbf{H}$; **ditarik lemah** | $\text{Al}, \text{Pt}, \text{W}, \beta\text{-Sn}$ |
+| **Feromagnetik** | $\chi_m \gg 0$, $\mu_r \gg 1$ | Momen sejajar sangat kuat dalam domain; **ditarik sangat kuat** (garis medan merapat) | $\text{Fe}, \text{Ni}, \text{Co}$, baja silikon, supermalloy ($\text{Ni–Fe–Mo}$) |
+
+![Klasifikasi material magnetik beserta tabel contoh nilai kerentanan magnetik $\chi_m$ dan permeabilitas relatif $\mu_r$ pada suhu kamar.](images/bab5_tabel_kerentanan.png){width=95%}
+
+---
+
+## Diamagnetisme dan Paramagnetisme
+
+Keduanya dijelaskan dengan baik oleh **teori klasik Langevin**, tetapi berasal dari mekanisme mikroskopis yang berbeda.
+
+![Perbandingan mekanisme, tanda suseptibilitas, dan ketergantungan suhu antara diamagnetisme dan paramagnetisme.](images/bab5_dia_vs_para.png){width=95%}
+
+### 1. Diamagnetisme (Teori Klasik Langevin)
+
+Diamagnetisme terjadi pada atom/ion dengan **kulit elektron tertutup** (tidak memiliki momen magnetik permanen karena $\boldsymbol{\mu}_S = 0$ dan $\boldsymbol{\mu}_L = 0$ saat $B = 0$). Ketika medan magnet eksternal $\mathbf{B}$ diberikan:
+
+- Sesuai **Hukum Lenz**, perubahan fluks magnetik menginduksi medan listrik yang mengubah kecepatan sudut orbital elektron sebesar **frekuensi sudut Larmor**:
+  $$\omega_L = \frac{e}{2m_e} B$$
+- Perubahan gerak orbital ini menghasilkan momen magnetik terinduksi yang **berlawanan arah dengan $\mathbf{B}$**:
+  $$\mu_{\text{ind}} = -\frac{e^2 r^2}{4m_e} B$$
+- Untuk $N$ elektron per satuan volume, diperoleh **suseptibilitas diamagnetik**:
+  $$\chi_{\text{dia}} = -\frac{N e^2 \mu_0 r^2}{4 m_e} < 0$$
+
+::: {.callout-note}
+## Catatan Penting Diamagnetisme
+1. Diamagnetisme muncul di **semua material** sebagai efek orbital terinduksi, tetapi pada material paramagnetik/feromagnetik efek ini kalah dominan oleh penyearahan momen permanen ($\chi_{\text{total}} = \chi_{\text{dia}} + \chi_{\text{para}}$).
+2. Nilai $\chi_{\text{dia}}$ **negatif, lemah, dan hampir tidak bergantung pada suhu $T$**.
+:::
+
+### 2. Paramagnetisme (Teori Klasik Langevin & Hukum Curie)
+
+Material paramagnetik memiliki $N$ **dipol magnetik permanen** ($\mu_m \neq 0$, misalnya akibat elektron tak berpasangan) yang pada $B=0$ berorientasi acak karena agitasi termal. Saat medan $\mathbf{B}$ diberikan:
+
+- Dipol mengalami torsi $\boldsymbol{\tau} = \boldsymbol{\mu}_m \times \mathbf{B}$ dengan energi potensial $E = -\mu_m B \cos\theta$.
+- Pada kesetimbangan termal, distribusi orientasi mengikuti **statistik Boltzmann** ($N \propto e^{-E/k_B T}$). Integrasi momen rata-rata terhadap sudut $\theta \in [0, \pi]$ menghasilkan **Fungsi Langevin** $L(\alpha)$:
+  $$\frac{M}{M_s} = L(\alpha) = \coth\alpha - \frac{1}{\alpha}, \qquad \alpha = \frac{\mu_m B}{k_B T}$$
+  dengan $M_s = N \mu_m$ adalah magnetisasi saturasi.
+
+![Kurva fungsi Langevin $L(\alpha)$ yang menunjukkan daerah linier pada medan lemah ($\alpha \ll 1$) dan kejenuhan pada medan kuat/suhu rendah ($\alpha \gg 1$).](images/bab5_fungsi_langevin.png){width=95%}
+
+- **Batas medan lemah / suhu tinggi ($\alpha \ll 1$):** menggunakan ekspansi $\coth\alpha \approx \frac{1}{\alpha} + \frac{\alpha}{3}$, diperoleh $L(\alpha) \approx \frac{\alpha}{3}$, sehingga suseptibilitas paramagnetik memenuhi **Hukum Curie**:
+  $$\chi_p = \frac{M}{H} = \frac{N \mu_m^2 \mu_0}{3 k_B T} = \frac{C}{T}$$
+  dengan $C = \frac{N \mu_m^2 \mu_0}{3 k_B}$ adalah **konstanta Curie**.
+
+---
+
+## Keteraturan Magnetik (*Magnetic Ordering*)
+
+Berbeda dengan paramagnetik yang dipolnya bebas satu sama lain, pada material **feromagnetik**, **antiferomagnetik**, dan **ferrimagnetik**, momen magnetik antaratom berinteraksi kuat sehingga terbentuk keteraturan spin spontan di bawah temperatur kritis tertentu.
+
+![Transisi fase magnetik akibat perubahan suhu: dari paramagnetik menuju feromagnetik di bawah $T_C$ dan menuju antiferomagnetik di bawah $T_N$.](images/bab5_transisi_curie_neel.png){width=95%}
+
+### Interaksi Pertukaran (*Exchange Interaction*)
+
+Keteraturan spin berasal dari **interaksi pertukaran**, yaitu efek mekanika kuantum akibat **prinsip eksklusi Pauli** dan **tumpang-tindih (*overlap*) fungsi gelombang elektron** antaratom tetangga. Dalam **Model Heisenberg**, energi interaksi dinyatakan sebagai:
+
+$$H = -J \sum_{\langle i,j \rangle} \mathbf{S}_i \cdot \mathbf{S}_j$$
+
+dengan $J$ adalah **konstanta pertukaran** (bergantung pada jarak antaratom, *overlap* orbital, konfigurasi elektron, dan sudut ikatan kristal):
+
+- **$J > 0$ (Feromagnetik):** spin tetangga cenderung **sejajar** ($\uparrow\uparrow$) $\implies$ menghasilkan magnetisasi spontan $M_s \neq 0$ di bawah **temperatur Curie ($T_C$)**.
+- **$J < 0$ (Antiferomagnetik):** spin tetangga cenderung **antiparalel** dengan besar sama ($\uparrow\downarrow$) $\implies$ dua subkisi saling meniadakan sehingga magnetisasi total $\approx 0$ di bawah **temperatur Néel ($T_N$)**.
+- **Kompetisi dengan energi termal ($k_B T$):** keteraturan muncul saat $|J| \gg k_B T$. Di atas $T_C$ atau $T_N$, agitasi termal merusak keteraturan dan material menjadi paramagnetik.
+
+![Mekanisme interaksi pertukaran (Model Heisenberg) beserta pengaruh tanda konstanta pertukaran $J$ dan energi termal $k_B T$.](images/bab5_interaksi_pertukaran.png){width=95%}
+
+### Hukum Curie–Weiss
+
+Untuk material dengan momen magnetik terlokalisasi dan interaksi pertukaran pada fasa paramagnetiknya ($T > T_C$ atau $T > T_N$), suseptibilitas mengikuti **Hukum Curie–Weiss**:
+
+$$\chi = \frac{C}{T - \theta} \quad \Longleftrightarrow \quad \frac{1}{\chi} = \frac{1}{C}(T - \theta)$$
+
+Nilai intersep $\theta$ (**konstanta Weiss**) pada grafik $1/\chi$ terhadap $T$ membedakan jenis keteraturan magnetik:
+
+- **$\theta \approx 0$:** **Paramagnetik** murni ($\chi = C/T$).
+- **$\theta > 0$:** **Feromagnetik** ($\chi$ divergen menuju $T_C$; di bawah $T_C$ muncul magnetisasi spontan).
+- **$\theta < 0$:** **Antiferomagnetik** ($\chi$ mencapai puncak maksimum pada $T = T_N$, lalu turun untuk $T < T_N$).
+
+![Grafik ketergantungan suseptibilitas $\chi(T)$ dan plot linier $1/\chi(T)$ untuk material paramagnetik, feromagnetik, dan antiferomagnetik.](images/bab5_curie_weiss.png){width=95%}
+
+### Ferrimagnetisme
+
+**Ferrimagnetik** terjadi ketika momen-momen magnet pada dua subkisi (atau lebih) tersusun **antiparalel**, tetapi **besar magnetisasi tiap subkisi tidak sama** ($|\mathbf{M}_A| \neq |\mathbf{M}_B|$) karena perbedaan jumlah ion atau jenis ion.
+
+- Akibatnya, momen tidak saling meniadakan sempurna sehingga menghasilkan **magnetisasi spontan neto** ($\mathbf{M}_{\text{total}} = \mathbf{M}_A + \mathbf{M}_B \neq 0$) dan menunjukkan kurva histeresis seperti feromagnetik.
+- **Contoh klasik:** magnetit ($\text{Fe}_3\text{O}_4$) dan ferit spinel ($\text{NiFe}_2\text{O}_4$, $\text{CoFe}_2\text{O}_4$), di mana subkisi A (posisi tetrahedral $\text{Fe}^{3+}$) berlawanan arah dengan subkisi B (posisi oktahedral $\text{Fe}^{2+}$ dan $\text{Fe}^{3+}$).
+
+![Konsep ferrimagnetik dengan dua subkisi antiparalel yang tidak setara serta perbandingannya dengan feromagnetik dan antiferomagnetik.](images/bab5_ferrimagnetik.png){width=95%}
+
+---
+
+## Domain Magnetik dan Kurva Histeresis
+
+### Struktur Domain dan Mekanisme Magnetisasi
+
+Pada material feromagnetik di bawah $T_C$, atom-atom dengan momen sejajar mengelompok membentuk **domain magnetik** yang dipisahkan oleh **dinding domain** (*domain wall*). Tanpa medan luar ($H=0$), arah domain-domain tersusun saling menutup sehingga magnetisasi makroskopis total nol.
+
+Ketika medan magnet luar $\mathbf{H}$ diterapkan, magnetisasi meningkat menuju saturasi ($M_s$ atau $B_s$) melalui dua mekanisme:
+
+1. **Pergerakan dinding domain (medan lemah):** domain yang searah dengan $\mathbf{H}$ tumbuh membesar mengorbankan domain yang berlawanan arah.
+2. **Rotasi magnetisasi domain (medan kuat):** arah magnetisasi seluruh domain berotasi hingga sejajar sempurna dengan $\mathbf{H}$.
+
+![Fotomikrograf pergeseran dinding domain pada kristal besi tunggal saat medan magnet $H$ ditingkatkan.](images/bab5_domain_magnetik.png){width=95%}
+
+### Kurva Histeresis Magnetik ($B\text{–}H$)
+
+Karena adanya hambatan (*drag*/*pinning*) terhadap pergerakan dinding domain, induksi magnetik $\mathbf{B}$ tertinggal terhadap perubahan medan $\mathbf{H}$, membentuk **loop histeresis**:
+
+- **Remanensi ($B_r$):** sisa induksi magnetik ketika medan luar dikembalikan ke nol ($H = 0$).
+- **Koersivitas ($H_c$):** medan magnet berlawanan arah yang diperlukan untuk menolkan kembali induksi magnetik ($B = 0$).
+- **Rugi Histeresis ($W_h$):** luas daerah di dalam loop $B\text{–}H$ menyatakan energi per satuan volume per siklus yang hilang menjadi panas:
+  $$W_h = \oint H\,dB$$
+
+Berdasarkan bentuk kurva histeresisnya, material feromagnetik dibedakan menjadi:
+
+| Jenis Feromagnetik | Bentuk Loop & Parameter | Karakteristik & Aplikasi |
+|---|---|---|
+| **Magnetik Lunak (*Soft Magnetic*)** | Loop sempit, $H_c$ kecil | Mudah dimagnetisasi/didemagnetisasi, rugi energi kecil; cocok untuk **inti transformator** dan **motor listrik** (mis. besi murni/komersial, $\text{Fe–Si}$). |
+| **Magnetik Keras (*Hard Magnetic*)** | Loop lebar, $B_r$ dan $H_c$ besar | Dinding domain sulit bergerak (ditambah partikel/void); cocok untuk **magnet permanen** (mis. baja tungsten, $\text{NdFeB}$, $\text{SmCo}$). |
+
+![Kurva histeresis magnetik yang menunjukkan remanensi ($B_r$), koersivitas ($H_c$), serta perbandingan material magnetik lunak (*soft*) dan keras (*hard*).](images/bab5_histeresis_lunak_keras.png){width=95%}
+
+::: {.callout-tip}
+## Ringkasan Intisari Bab 5
+- Kemagnetan mikroskopis berasal dari momentum sudut orbital ($\boldsymbol{\mu}_L$) dan spin ($\boldsymbol{\mu}_S$) elektron dalam skala Magneton Bohr ($\mu_B$).
+- **Diamagnetik** ($\chi_m < 0$, konstan terhadap $T$) berasal dari induksi orbital (Hukum Lenz); **paramagnetik** ($\chi_m = C/T$) berasal dari penyearahan dipol permanen (Hukum Curie).
+- **Interaksi pertukaran** ($H = -J \sum \mathbf{S}_i \cdot \mathbf{S}_j$) memicu keteraturan spontan: feromagnetik ($J>0$, $T < T_C$), antiferomagnetik ($J<0$, $T < T_N$), dan ferrimagnetik (subkisi antiparalel tak setara).
+- Pergerakan dinding domain pada feromagnetik menghasilkan kurva histeresis dengan parameter kunci **remanensi ($B_r$)** dan **koersivitas ($H_c$)**.
+:::

@@ -1,0 +1,142 @@
+# Ferroelektrik dan Piezoelektrik
+
+Bab ini membahas dua fenomena khusus yang berkaitan erat dengan material dielektrik, yaitu **ferroelektrisitas** (polarisasi spontan yang dapat dibalik oleh medan listrik eksternal) dan **piezoelektrisitas** (keterkaitan langsung antara tegangan mekanik dan polarisasi listrik), beserta mekanisme mikroskopis, transisi fase, kurva histeresis, serta aplikasinya.
+
+---
+
+## Perbandingan Awal: Ferroelektrisitas vs Piezoelektrisitas
+
+- **Ferroelektrisitas:** sifat material yang memiliki **polarisasi spontan ($\mathbf{P}_s$)** tanpa medan listrik luar, dan arah polarisasinya **dapat dibalik (*switched*)** oleh medan listrik eksternal (memiliki dua atau lebih keadaan stabil berlawanan arah, contoh: $\text{BaTiO}_3$, PZT).
+- **Piezoelektrisitas:** munculnya polarisasi listrik akibat pemberian **tegangan mekanik** (*direct piezoelectric effect*), dan sebaliknya timbulnya deformasi mekanik akibat pemberian **medan listrik** (*converse piezoelectric effect*, contoh: kuarsa, PZT).
+
+![Gambaran umum fenomena ferroelektrisitas dan piezoelektrisitas pada material dielektrik.](images/bab4_ferro_vs_piezo.png){width=95%}
+
+---
+
+## Ferroelektrisitas
+
+### Pengertian dan Makna Polarisasi Spontan
+
+**Kristal ferroelektrik** menunjukkan polarisasi listrik secara alami meskipun tidak ada medan listrik eksternal ($E = 0$). Polarisasi spontan ini muncul karena pusat muatan positif dan negatif dalam sel satuan tidak lagi berimpit, yang dipengaruhi oleh **suhu** (hilang di atas suhu Curie $T_C$) dan **komposisi kimia/doping**.
+
+### Dua Mekanisme Transisi Fase Ferroelektrik
+
+Berdasarkan pengaruh suhu di sekitar **titik Curie ($T_C$)**, transisi dari fase **paraelektrik** ($T > T_C$, $P_s = 0$) ke fase **ferroelektrik** ($T < T_C$, $P_s \neq 0$) terbagi menjadi dua mekanisme utama:
+
+| Aspek | Tipe *Displacive* (Pergeseran Kisi) | Tipe *Order–Disorder* (Ketakteraturan–Keteraturan) |
+|---|---|---|
+| **Asal dipol** | Muncul saat $T < T_C$ karena pergeseran ion dari posisi simetris | Dipol lokal sudah ada sejak awal (mis. pada ikatan kovalen polar) |
+| **Kondisi $T > T_C$ (paraelektrik)** | Struktur kristal rata-rata simetris, pusat muatan berimpit | Orientasi dipol lokal acak sehingga $\langle P \rangle = 0$ |
+| **Kondisi $T < T_C$ (ferroelektrik)** | Ion bergeser dari pusat simetri $\implies$ muncul dipol spontan $\mathbf{P}_s$ | Dipol lokal menjadi teratur/searah $\implies \langle P \rangle \neq 0$ |
+| **Contoh material** | Perovskit: $\text{BaTiO}_3$, $\text{PbTiO}_3$, $\text{SrTiO}_3$ | $\text{KH}_2\text{PO}_4$ (KDP), triglisin sulfat (TGS) |
+
+![Dua mekanisme transisi fase ferroelektrik akibat perubahan suhu: tipe *displacive* dan tipe *order–disorder*.](images/bab4_transisi_fase.png){width=95%}
+
+### Analogi Feromagnetik dan Feroelektrik Tipe *Order–Disorder*
+
+Feroelektrik tipe *order–disorder* memiliki analogi langsung dengan **feromagnetik**: pada keduanya, momen lokal (dipol listrik atau momen magnetik) sudah ada pada $T > T_C$ dengan orientasi acak, lalu menjadi teratur searah saat $T < T_C$ sehingga menghasilkan polarisasi spontan atau magnetisasi spontan. Perbedaannya, keteraturan pada feromagnetik disebabkan oleh *interaksi pertukaran (exchange)*, sedangkan pada feroelektrik disebabkan oleh *interaksi antardipol dan struktur kristal*.
+
+![Analogi antara material feromagnetik dan feroelektrik tipe *order–disorder*.](images/bab4_analogi_feromagnetik.png){width=95%}
+
+---
+
+## Struktur Kristal Perovskit ($\text{BaTiO}_3$) dan Titik Curie
+
+### Data Beberapa Kristal Ferroelektrik
+
+| Tipe | Material / Formula | Suhu Curie $T_C$ ($\text{K}$) | Polarisasi Spontan $P_s$ ($\mu\text{C/cm}^2$) |
+|---|---|---|---|
+| **Tipe KDP** | $\text{KH}_2\text{PO}_4$ | $123$ | $4{,}75$ |
+| **Tipe TGS** | Triglisin sulfat (TGS) | $322$ | $2{,}8$ |
+| **Perovskit** | $\text{BaTiO}_3$ | $408$ ($\approx 130\,^\circ\text{C}$) | $26{,}0$ |
+| **Perovskit** | $\text{KNbO}_3$ | $708$ | $30{,}0$ |
+| **Perovskit** | $\text{PbTiO}_3$ | $765$ | $>50$ |
+| **Perovskit** | $\text{LiNbO}_3$ | $1480$ | $71$ |
+
+### Urutan Transisi Fase dan Perubahan Struktur pada $\text{BaTiO}_3$
+
+Barium titanat ($\text{BaTiO}_3$) adalah contoh klasik ferroelektrik berstruktur **perovskit ($\text{ABO}_3$)**: ion $\text{Ba}^{2+}$ berada di sudut kubus, ion $\text{O}^{2-}$ di pusat bidang (*face center*), dan ion $\text{Ti}^{4+}$ di pusat badan (*body center*).
+
+Saat didinginkan, $\text{BaTiO}_3$ mengalami urutan transisi fase berikut:
+
+1. **$T > 130\,^\circ\text{C}$ ($T > T_C$):** fase **kubik (paraelektrik)** — simetris, $\text{Ti}^{4+}$ tepat di pusat sehingga $P_s = 0$.
+2. **$0\,^\circ\text{C} < T < 130\,^\circ\text{C}$:** fase **tetragonal (ferroelektrik)** ($c/a \approx 1{,}01$) — ion $\text{Ti}^{4+}$ dan $\text{Ba}^{2+}$ bergeser relatif terhadap $\text{O}^{2-}$, menghasilkan polarisasi spontan sepanjang arah kubik $[001]$.
+3. **$-90\,^\circ\text{C} < T < 0\,^\circ\text{C}$:** fase **ortorombik (ferroelektrik)** — polarisasi spontan sepanjang arah $[110]$.
+4. **$T < -90\,^\circ\text{C}$:** fase **rombohedral (ferroelektrik)** — polarisasi spontan sepanjang arah $[111]$.
+
+![Struktur kubik (paraelektrik) dan tetragonal (ferroelektrik) pada kristal $\text{BaTiO}_3$.](images/bab4_struktur_batio3.png){width=95%}
+
+![Urutan transisi fase dan arah polarisasi spontan pada kristal perovskit.](images/bab4_urutan_perovskit.png){width=90%}
+
+Di sekitar **titik Curie ($T_C$)** dan setiap suhu transisi fase, konstanta dielektrik ($\varepsilon_r$) mengalami lonjakan/puncak yang sangat tajam. Hal ini terjadi karena mendekati $T_C$, struktur kristal menjadi sangat "lunak" dan mudah terpolarisasi sehingga pergeseran kecil ion menghasilkan perubahan polarisasi dan suseptibilitas listrik yang sangat besar.
+
+![Perubahan konstanta dielektrik $\varepsilon_r$ (sumbu $a$ dan $c$) terhadap suhu pada $\text{BaTiO}_3$ beserta puncak di titik Curie.](images/bab4_titik_curie_batio3.png){width=95%}
+
+---
+
+## Domain Ferroelektrik dan Kurva Histeresis
+
+### Domain Ferroelektrik dan *Poling*
+
+Dalam material ferroelektrik polikristalin, terdapat banyak **domain ferroelektrik** (daerah dengan arah polarisasi seragam) yang dipisahkan oleh **dinding domain**.
+
+- **Sebelum *poling*:** orientasi domain acak sehingga polarisasi neto keseluruhan nol ($P_R = 0$).
+- **Setelah *poling* (diberi medan listrik kuat):** domain-domain cenderung searah dengan medan listrik sehingga tertinggal **polarisasi remanen neto ($P_R \neq 0$)** meskipun medan luar telah dimatikan.
+
+![Orientasi domain ferroelektrik sebelum dan sesudah proses polarisasi (*poling*).](images/bab4_domain_feroelektrik.png){width=90%}
+
+### Kurva Histeresis Ferroelektrik ($P\text{-}E$)
+
+Konsekuensi utama dari pembalikan (*switching*) dinding domain oleh medan listrik eksternal adalah munculnya **kurva histeresis ferroelektrik**:
+
+1. **Peningkatan medan awal ($A \to B \to C$):** domain yang tidak searah mulai berbalik mengikuti medan secara nonlinier hingga semua domain terarah dan mencapai kejenuhan (*saturasi*).
+2. **Medan diturunkan ke nol ($C \to E$):** sebagian domain berbalik, namun pada $E = 0$ polarisasi tidak kembali ke nol. Nilai polarisasi yang tersisa disebut **polarisasi remanen ($P_R$)**.
+3. **Medan dibalik hingga polarisasi nol ($E \to F$):** medan listrik berlawanan arah yang dibutuhkan untuk menolkan polarisasi disebut **medan koersif ($E_C$)**.
+4. **Polarisasi spontan ($P_S$):** diperoleh dari perpotongan sumbu polarisasi dengan perpanjangan segmen linier kejenuhan ($CD$).
+
+![Kurva histeresis ferroelektrik yang menunjukkan polarisasi saturasi/spontan ($P_S$), polarisasi remanen ($P_R$), dan medan koersif ($E_C$).](images/bab4_kurva_histeresis.png){width=90%}
+
+### Contoh Aplikasi Ferroelektrik: FeRAM
+
+**FeRAM (*Ferroelectric Random Access Memory*)** memanfaatkan dua keadaan polarisasi stabil pada lapisan ferroelektrik (polarisasi ke atas untuk bit **"1"** dan ke bawah untuk bit **"0"**):
+
+- **Menulis (*write*):** diberi medan listrik $E > E_C$ untuk mengarahkan polarisasi.
+- **Membaca (*read*):** mendeteksi arah polarisasi melalui respons muatan listrik.
+- **Keunggulan:** bersifat **non-volatil** (data tetap tersimpan pada $P_R$ tanpa catu daya), kecepatan tulis/baca tinggi, konsumsi daya rendah, dan ketahanan siklus sangat tinggi ($10^{12} - 10^{14}$ siklus).
+
+![Prinsip kerja memori non-volatil FeRAM berbasis dua arah polarisasi stabil ferroelektrik.](images/bab4_aplikasi_feram.png){width=95%}
+
+---
+
+## Piezoelektrisitas
+
+### Pengertian dan Asal Mikroskopis
+
+Efek piezoelektrik pertama kali ditemukan pada tahun 1880 oleh **Jacques dan Pierre Curie**. Secara mikroskopis, piezoelektrisitas berasal dari **perpindahan muatan ionik** di dalam struktur kristal yang tidak memiliki pusat simetri (non-sentrosimetris):
+
+- **Tanpa regangan luar:** distribusi muatan simetris sehingga momen dipol neto bernilai nol ($P = 0$).
+- **Saat diberi tegangan mekanik:** ion-ion bergeser sehingga distribusi muatan menjadi tidak simetris dan terbentuk polarisasi listrik neto ($P \neq 0$).
+
+### *Direct* vs *Converse Piezoelectric Effect*
+
+1. ***Direct Piezoelectric Effect* (Efek Langsung):** pemberian tegangan mekanik (tekanan/kompresi atau tarikan) pada kristal/keramik piezoelektrik mengubah momen dipol dan **menghasilkan tegangan listrik**.
+   - Pada keramik yang telah di-*poling*, kompresi menghasilkan tegangan dengan polaritas sama seperti tegangan *poling*, sedangkan tarikan menghasilkan polaritas berlawanan.
+2. ***Converse Piezoelectric Effect* (Efek Kebalikan):** pemberian medan atau tegangan listrik pada material piezoelektrik **menghasilkan regangan (deformasi mekanik)** berupa pemanjangan atau pemendekan.
+
+![Perbandingan (a) *direct piezoelectric effect* dan (b) *converse piezoelectric effect*.](images/bab4_efek_piezoelektrik.png){width=95%}
+
+![Respons keramik piezoelektrik yang telah di-*poling* terhadap gaya mekanik (efek langsung) dan tegangan listrik (efek kebalikan).](images/bab4_keramik_piezoelektrik.png){width=95%}
+
+### Aplikasi Material Piezoelektrik
+
+- **Berbasis *Direct Piezoelectric Effect* (mekanik $\to$ listrik):**
+  - **Pemantik api elektronik (*piezoelectric igniter*):** tekanan tombol menggerakkan pegas yang menekan kristal PZT/$\text{BaTiO}_3$, menghasilkan tegangan listrik tinggi hingga timbul percikan api di celah elektroda untuk menyalakan gas kompor.
+  - Sensor tekanan, mikrofon, dan *pickup* akustik.
+- **Berbasis *Converse Piezoelectric Effect* (listrik $\to$ mekanik):**
+  - ***Buzzer* / *speaker* piezoelektrik:** tegangan AC menggetarkan elemen untuk menghasilkan suara.
+  - **Transduser ultrasonik (USG):** getaran frekuensi tinggi memancarkan gelombang ultrasonik untuk pencitraan medis.
+  - **Aktuator piezoelektrik & *nanopositioner*:** menghasilkan pergeseran mekanik berskala sangat kecil dengan presisi tinggi (misalnya sistem autofokus lensa).
+
+![Prinsip kerja pemantik api elektronik menggunakan efek piezoelektrik langsung.](images/bab4_aplikasi_pemantik.png){width=95%}
+
+![Berbagai aplikasi *converse piezoelectric effect*: *buzzer*, transduser USG, aktuator, dan *nanopositioner*.](images/bab4_aplikasi_converse.png){width=95%}

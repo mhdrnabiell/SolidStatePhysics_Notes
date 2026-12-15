@@ -1,0 +1,202 @@
+# Elektron dalam Zat Padat
+
+Bab ini membahas perilaku elektron di dalam kisi kristal periodik sebagai dasar untuk memahami perbedaan sifat listrik antara **konduktor (logam)**, **semikonduktor**, dan **isolator**.
+
+---
+
+## Mengapa Mempelajari Elektron dalam Zat Padat?
+
+Semua bahan tersusun atas atom, namun perilaku elektronnya berbeda-beda:
+
+- **Logam (penghantar listrik):** elektron valensi dapat bergerak bebas di dalam kisi sehingga menghantarkan listrik dengan baik (contoh: tembaga).
+- **Isolator listrik:** elektron terikat kuat pada atom dan tidak dapat bergerak bebas (contoh: kaca).
+
+Dengan memahami bagaimana elektron bergerak dan memiliki tingkat energi di dalam zat padat, kita dapat menjelaskan sifat listrik material serta memanfaatkannya dalam teknologi.
+
+---
+
+## Pembentukan Pita Energi dalam Kristal
+
+Ketika banyak atom bergabung membentuk kristal padat, tingkat energi atomik yang semula diskrit berubah menjadi **pita energi** (*energy band*):
+
+1. **Atom terisolasi (satu atom):** elektron menempati tingkat-tingkat energi diskrit tertentu (misalnya $1s, 2s, 2p, 3s, 3p$).
+2. **Dua atom berinteraksi (molekul):** saat dua atom mendekat, orbital elektron valensi saling bertumpang tindih (*overlap*) sehingga satu tingkat energi terpecah (*energy level splitting*) menjadi keadaan ikatan ($E^-$, energi lebih rendah) dan keadaan antiikatan ($E^+$, energi lebih tinggi).
+3. **Banyak atom ($N \sim 10^{23}$ atom membentuk kristal):** setiap tingkat energi terpecah menjadi $\sim N$ tingkat energi yang sangat rapat sehingga tampak kontinu membentuk **pita energi**.
+4. **Struktur pita energi dalam kristal:** kumpulan tingkat energi membentuk **pita valensi** (umumnya terisi elektron) dan **pita konduksi** (umumnya kosong atau terisi sebagian), yang dipisahkan oleh **celah pita (*band gap*)** di mana tidak ada keadaan energi yang diizinkan.
+
+![Tahapan pembentukan pita energi dari atom terisolasi hingga struktur pita energi dalam kristal.](images/bab1_pembentukan_pita.png){width=95%}
+
+### Contoh: Pembentukan Pita Energi pada Silikon (Si)
+
+Atom silikon ($Z = 14$) memiliki konfigurasi elektron $1s^2\,2s^2\,2p^6\,3s^2\,3p^2$. Orbital $3s$ dan $3p$ (4 elektron valensi) saling berinteraksi ketika $\sim 10^{23}$ atom Si membentuk kristal, menghasilkan pita valensi dan pita konduksi berkarakter campuran $3s\text{-}3p$ dengan celah energi $E_g \approx 1{,}1\text{ eV}$ pada suhu $300\text{ K}$.
+
+![Pembentukan pita energi pada kristal Silikon (Si) dari orbital valensi $3s$ dan $3p$.](images/bab1_silikon_pita.png){width=95%}
+
+---
+
+## Model Teori Pita Energi dan Teorema Bloch
+
+### Asumsi Dasar Model
+
+Teori pita energi zat padat dibangun di atas empat asumsi utama:
+
+1. **Potensial periodik:** elektron bergerak dalam potensial periodik ion-ion kisi yang memenuhi
+   $$V(\mathbf{r} + \mathbf{R}) = V(\mathbf{r})$$
+   dengan $\mathbf{R}$ adalah vektor translasi kisi.
+2. **Kristal ideal:** kisi dianggap sempurna, periodik, tanpa cacat (*defect*) maupun ketakmurnian (*impurity*), dan getaran termal diabaikan (potensial statik).
+3. **Pendekatan elektron tunggal:** perilaku satu elektron dianalisis dengan pengaruh elektron lain dirangkum dalam potensial efektif $V(\mathbf{r})$.
+4. **Persamaan Schrödinger satu elektron:**
+   $$-\frac{\hbar^2}{2m_0}\nabla^2\psi(\mathbf{r}) + V(\mathbf{r})\psi(\mathbf{r}) = E\psi(\mathbf{r})$$
+   dan untuk kristal 1 dimensi:
+   $$-\frac{\hbar^2}{2m_0}\frac{d^2\psi(x)}{dx^2} + V(x)\psi(x) = E\psi(x)$$
+
+### Teorema Bloch & Syarat Batas Born–von Kármán
+
+**Teorema Bloch** menyatakan bahwa fungsi gelombang elektron dalam potensial periodik berbentuk **gelombang Bloch**, yaitu hasil perkalian antara fungsi periodik kisi dan gelombang bidang:
+
+$$\psi_{\mathbf{k}}(\mathbf{r}) = U_{\mathbf{k}}(\mathbf{r})\,e^{i\mathbf{k}\cdot\mathbf{r}}$$
+
+dengan $U_{\mathbf{k}}(\mathbf{r} + \mathbf{R}) = U_{\mathbf{k}}(\mathbf{r})$ memiliki periodisitas yang sama dengan kisi kristal. Untuk 1 dimensi ($V(x+a)=V(x)$):
+
+$$\psi_k(x) = u_k(x)\,e^{ikx}, \qquad u_k(x+a) = u_k(x)$$
+
+![Potensial periodik $V(x)$ dengan konstanta kisi $a$ dan bentuk fungsi gelombang Bloch $\psi_k(x) = u_k(x)e^{ikx}$.](images/bab1_gelombang_bloch.png){width=95%}
+
+**Asal hubungan translasi & syarat batas siklis Born–von Kármán:**
+
+- Operator translasi $T(a)$ menggeser posisi sejauh satu konstanta kisi $a$: $(T(a)\psi)(x) = \psi(x+a)$. Karena $V(x)$ periodik, $[H, T(a)] = 0$, sehingga eigenstate $H$ dapat dipilih sebagai eigenstate $T(a)$:
+  $$\psi(x + a) = \lambda\,\psi(x)$$
+- Pada kristal linier 1D sepanjang $N$ sel identik, syarat batas siklis $\psi(x + Na) = \psi(x)$ menuntut $\lambda^N = 1 = e^{i2\pi n}$, sehingga:
+  $$\lambda = e^{ika}, \qquad k = \frac{2\pi n}{Na} \quad (n = 0, \pm 1, \pm 2, \dots)$$
+- Akibatnya, pergeseran sejauh satu sel kisi hanya mengubah fase fungsi gelombang sebesar $ka$: $\psi(x+a) = e^{ika}\psi(x)$.
+
+### Simetri Pembalikan Waktu (*Time-Reversal Symmetry*)
+
+Karena $V(x)$ bernilai riil ($V^*(x)=V(x)$), jika $\psi_k(x)$ adalah solusi persamaan Schrödinger dengan energi $E$, maka konjugat kompleksnya $\psi_k^*(x) = \psi_{-k}(x)$ juga merupakan solusi dengan energi yang sama:
+
+$$E(k) = E(-k)$$
+
+Artinya, kurva dispersi $E(k)$ selalu **simetrik terhadap $k = 0$** (keadaan dengan momentum kristal berlawanan $+k$ dan $-k$ memiliki energi yang sama).
+
+::: {.callout-note}
+## Batasan Teorema Bloch
+Teorema Bloch **tidak langsung memberikan** bentuk eksplisit $U_k(x)$ maupun nilai energi $E(k)$. Untuk memperoleh $E(k)$, persamaan Schrödinger tetap harus diselesaikan untuk potensial periodik yang spesifik—salah satunya melalui **Model Kronig–Penney**.
+:::
+
+---
+
+## Model Kronig–Penney
+
+Model Kronig–Penney menyederhanakan potensial periodik 1D dalam kristal menjadi deretan **sumur dan penghalang potensial persegi berulang** dengan periode $L = a + b$:
+
+$$V(x) = \begin{cases} 0, & -b < x < 0 \quad (\text{daerah I}) \\ V_0, & 0 < x < a \quad (\text{daerah II}) \end{cases}$$
+
+![Model potensial periodik Kronig–Penney 1 dimensi (Neamen, 2012).](images/bab1_kronig_penney_potensial.png){width=75%}
+
+### Garis Besar Penyelesaian
+
+1. Substitusi fungsi gelombang Bloch $\Psi_1(x) = U_1(x)e^{ikx}$ (daerah I) dan $\Psi_2(x) = U_2(x)e^{ikx}$ (daerah II) ke dalam persamaan Schrödinger 1D dengan parameter:
+   $$\alpha^2 = \frac{2m_0 E}{\hbar^2}, \qquad \beta^2 = \frac{2m_0(V_0 - E)}{\hbar^2}$$
+2. Menerapkan **syarat kontinuitas** fungsi gelombang dan turunannya di $x = 0$ serta **syarat batas periodik** di $x = a$ dan $x = -b$.
+3. Agar sistem persamaan homogen memiliki solusi nontrivial ($A, B, C, D \neq 0$), determinan matriks koefisien harus sama dengan nol, menghasilkan **persamaan dispersi Kronig–Penney**:
+   $$\frac{\beta^2 - \alpha^2}{2\alpha\beta}\sinh(\beta b)\sin(\alpha a) + \cosh(\beta b)\cos(\alpha a) = \cos k(a+b)$$
+
+### Interpretasi Grafis: Pita Energi dan Celah Pita
+
+Misalkan ruas kiri persamaan di atas dinyatakan sebagai fungsi $f(\alpha a)$. Karena nilai $\cos ka$ hanya terdefinisi untuk bilangan riil $k$ pada rentang:
+
+$$-1 \le \cos(ka) \le +1$$
+
+maka **hanya rentang energi $E$ di mana $|f(\alpha a)| \le 1$ yang diizinkan**. Rentang di luar $[-1, +1]$ tidak memiliki solusi $k$ riil dan membentuk **celah energi (*forbidden gap*)**.
+
+![Gambaran grafis persamaan Kronig–Penney: daerah di antara $-1$ dan $+1$ adalah pita energi yang diizinkan, sedangkan daerah di luarnya (arsiran abu-abu) adalah celah pita.](images/bab1_kronig_penney_grafik.png){width=90%}
+
+![Hubungan antara potensial sumur persegi periodik dan munculnya pita energi yang diizinkan (*allowed band*) serta celah pita (*forbidden gap*) pada kurva $E(k)$.](images/bab1_kronig_penney_dispersi.png){width=95%}
+
+### Perbandingan: Model Elektron Bebas vs Model Kronig–Penney
+
+| Aspek | Model Elektron Bebas | Model Kronig–Penney |
+|---|---|---|
+| **Potensial kisi** | Dianggap nol ($V = 0$) | Potensial periodik sumur & penghalang |
+| **Relasi dispersi $E(k)$** | $E(k) = \dfrac{\hbar^2 k^2}{2m}$ (parabola kontinu) | Kurva termodifikasi oleh potensial periodik |
+| **Celah energi (*band gap*)** | **Tidak ada** | **Ada** di batas zona Brillouin ($k = \pm \frac{n\pi}{a}$) |
+| **Spektrum energi** | Kontinu untuk semua $E \ge 0$ | Terpecah menjadi *allowed bands* dan *forbidden gaps* |
+
+![Perbandingan kurva dispersi $E(k)$ antara Model Elektron Bebas dan Model Kronig–Penney.](images/bab1_bebas_vs_kronig.png){width=95%}
+
+---
+
+## Klasifikasi Material: Konduktor, Semikonduktor, dan Isolator
+
+Berdasarkan lebar celah pita $E_g$ (selisih energi antara dasar pita konduksi $E_C$ dan puncak pita valensi $E_V$) serta posisi **tingkat energi Fermi ($E_F$)**, zat padat dikelompokkan menjadi tiga kelas:
+
+| Sifat Utama | Konduktor (Logam) | Semikonduktor | Isolator |
+|---|---|---|---|
+| **Lebar *band gap* ($E_g$)** | $E_g = 0$ (pita tumpang tindih atau terisi sebagian) | Kecil ($\approx 0{,}1 - 3\text{ eV}$) | Besar ($> 3 - 5\text{ eV}$) |
+| **Posisi $E_F$** | Berada di dalam pita yang diperkenankan | Berada di dalam daerah terlarang (*band gap*) | Berada di dalam daerah terlarang (*band gap*) |
+| **Pengisian pita pada $T > 0\text{ K}$** | Pita konduksi terisi sebagian | Sebagian elektron tereksitasi ke pita konduksi, meninggalkan *hole* di pita valensi | Pita valensi terisi penuh, pita konduksi hampir kosong |
+| **Konduktivitas listrik** | Sangat tinggi | Meningkat seiring kenaikan temperatur $T$ | Sangat rendah / tidak menghantarkan |
+| **Contoh material** | $\text{Cu, Al, Ag}$ | $\text{Si, Ge, GaAs}$ | Intan ($\text{C}$), $\text{SiO}_2$, kaca, keramik |
+
+![Perbandingan struktur pita energi pada (a) Isolator, (b) Semikonduktor, dan (c) Konduktor/logam.](images/bab1_pita_konduktor_semi_isolator.png){width=95%}
+
+### Distribusi Fermi–Dirac dan Energi Fermi
+
+Probabilitas suatu keadaan energi $E$ ditempati oleh elektron pada temperatur absolut $T$ diberikan oleh **fungsi distribusi Fermi–Dirac**:
+
+$$f(E) = \frac{1}{e^{(E - \mu)/(k_B T)} + 1}$$
+
+dengan $\mu$ adalah potensial kimia elektron (tingkat Fermi $E_F$ pada temperatur $T$) dan $k_B$ adalah konstanta Boltzmann.
+
+- **Pada $T = 0\text{ K}$:** fungsi tangga tegas; $f(E) = 1$ untuk $E < E_F$ (semua keadaan terisi) dan $f(E) = 0$ untuk $E > E_F$ (semua keadaan kosong).
+- **Pada $T > 0\text{ K}$:** kurva melandai di sekitar $E_F$ dengan lebar transisi $\sim k_B T$, dan tepat pada $E = \mu(T)$, probabilitas pengisian adalah $f(E) = 0{,}5$ ($50\%$).
+
+![Kurva distribusi Fermi–Dirac $f(E)$ pada berbagai temperatur ($0\text{ K}, 300\text{ K}, 600\text{ K}, 1200\text{ K}$) beserta makna fisiknya.](images/bab1_fermi_dirac.png){width=95%}
+
+### Penyebab Perbedaan *Band Gap* Antar Material
+
+Besar kecilnya *band gap* ditentukan oleh struktur elektronik material melalui empat faktor utama:
+
+1. **Kekuatan potensial periodik kristal:** semakin kuat komponen potensial periodik ion kisi, semakin lebar celah energi yang terbentuk.
+2. **Jarak antaratom dan struktur kristal:** jarak kecil memperkuat interaksi/tumpang tindih orbital; perbedaan struktur kristal (*diamond*, *zinc blende*, *fcc*, dll.) mengubah lebar pita.
+3. **Jenis atom dan konfigurasi elektron:** unsur yang berbeda memiliki energi orbital dan jumlah elektron valensi yang berbeda (misalnya Si vs C).
+4. **Jenis ikatan antaratom:** ikatan kovalen (Si, Ge) umumnya ber-*band gap* sedang–besar, ikatan ionik (NaCl, MgO) ber-*band gap* besar, sedangkan ikatan logam (Cu, Al) memiliki elektron terdelokalisasi tanpa *band gap* efektif di $E_F$.
+
+![Empat faktor utama yang memengaruhi besar *band gap* pada konduktor, semikonduktor, dan isolator.](images/bab1_faktor_band_gap.png){width=95%}
+
+---
+
+## Mekanisme Konduksi: Transisi Interband & Intraband
+
+### Transisi Interband (Pita Valensi $\rightarrow$ Pita Konduksi)
+
+Elektron dapat berpindah melintasi celah pita dari pita valensi ke pita konduksi melalui tiga mekanisme:
+
+1. **Energi termal (panas):** pada $T > 0\text{ K}$, sebagian elektron memperoleh energi termal $\sim k_B T$ untuk melampaui $E_g$.
+2. **Energi cahaya (foton):** elektron menyerap foton jika memenuhi syarat $h\nu \ge E_g$ (prinsip dasar sel surya dan fotodioda).
+3. **Medan listrik yang sangat kuat:** melalui *Zener tunneling* (terobosan kuantum menembus celah pita) atau *impact ionization* (tumbukan berenergi tinggi yang membangkitkan pasangan elektron–*hole*, contoh pada *avalanche breakdown*).
+
+![Tiga mekanisme transisi *interband* yang memindahkan elektron dari pita valensi ke pita konduksi.](images/bab1_transisi_interband.png){width=95%}
+
+### Transisi Intraband, Kecepatan Grup, dan Mengapa Pita Penuh Tidak Menghantarkan Arus
+
+Di bawah pengaruh medan listrik luar $E_{\text{listrik}}$, vektor gelombang elektron berubah menurut:
+
+$$\hbar\frac{dk}{dt} = -e E_{\text{listrik}}$$
+
+Elektron bergerak dengan **kecepatan grup** yang ditentukan oleh kemiringan kurva dispersi $E(k)$:
+
+$$v_g = \frac{d\omega}{dk} = \frac{1}{\hbar}\frac{dE}{dk}$$
+
+Rapat arus listrik total dalam kristal bervolume $\vartheta$ adalah penjumlahan kecepatan grup seluruh elektron yang menempati keadaan $i$:
+
+$$J = -\frac{e}{\vartheta}\sum_i v_i$$
+
+::: {.callout-important}
+## Mengapa Pita Penuh ($J = 0$) dan Pita Kosong Tidak Menghasilkan Arus?
+Karena simetri $E(k) = E(-k)$, maka untuk setiap keadaan $k$ terdapat pasangan $-k$ dengan kecepatan grup berlawanan arah:
+$$v_g(-k) = -v_g(k)$$
+Jika suatu pita **terisi penuh elektron**, setiap kontribusi $v_g(k)$ saling meniadakan dengan $v_g(-k)$ sehingga $\sum_i v_i = 0 \implies J = 0$. Demikian pula bila pita **kosong sama sekali**. Arus listrik neto hanya dapat muncul jika pita **terisi sebagian** sehingga masih tersedia keadaan kosong bagi elektron untuk berpindah dan mendistribusikan ulang momentumnya.
+:::
+
+![Simetri kurva $E(k) = E(-k)$ yang menyebabkan kontribusi kecepatan grup di $+k$ dan $-k$ saling meniadakan pada pita penuh.](images/bab1_kurva_ek_simetri.png){width=90%}
